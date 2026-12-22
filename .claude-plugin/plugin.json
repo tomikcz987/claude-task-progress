@@ -1,1 +1,21 @@
-
+{
+  "name": "task-progress",
+  "version": "0.1.0",
+  "description": "Shows the progress of a larger task in Claude Code's working line: a bar, the current step and how long it has been running.",
+  "license": "MIT",
+  "keywords": [
+    "mod",
+    "progress",
+    "steps",
+    "spinner",
+    "terminal",
+    "ui"
+  ],
+  "author": {
+    "name": "tomikcz987",
+    "url": "https://github.com/tomikcz987"
+  },
+  "types": "./types/index.d.ts",
+  "repository": "https://github.com/tomikcz987/claude-task-progress",
+  "homepage": "https://github.com/tomikcz987/claude-task-progress"
+}

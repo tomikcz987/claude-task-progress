@@ -1,0 +1,14 @@
+{
+  "name": "task-progress",
+  "description": "Progress of a larger task in Claude Code's working line: a bar, the current step and its time.",
+  "owner": {
+    "name": "tomikcz987",
+    "url": "https://github.com/tomikcz987"
+  },
+  "plugins": [
+    {
+      "name": "task-progress",
+      "source": "./"
+    }
+  ]
+}
